@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "module": "commonjs", // NestJS cần commonjs
+    "moduleResolution": "node", // resolution chuẩn Node
+    "esModuleInterop": true,
+    "isolatedModules": false, // ts-node + NestJS chạy dev cần false
+    "declaration": false, // không cần generate .d.ts cho dev
+    "removeComments": true,
+    "emitDecoratorMetadata": true, // cần cho decorator NestJS
+    "experimentalDecorators": true, // cần cho decorator NestJS
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2020", // ES2023 quá mới, gây lỗi Windows ts-node
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strict": true // bật strict mode tổng quát
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

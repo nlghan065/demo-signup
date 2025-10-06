@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+  overflow-x: hidden; /* chặn scroll ngang */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px; /* thanh chỉ cao 50px */
+  padding: 0 20px; /* chỉ giữ padding ngang */
+  background: linear-gradient(90deg, #6ed6c5, #6ec6e8);
+}
+
+.navbar logo {
+  font-family: "Pacifico", cursive;
+  font-size: 28px;
+  color: white;
+  letter-spacing: 2px;
+  margin-left: 50px;
+}
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Container bọc cả form và ảnh */
+.login-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 1000px; /* Giới hạn tối đa */
+  width: 100%; /* chiếm 100% bên trong wrapper */
+  margin: 40px auto;
+  box-sizing: border-box;
+}
+
+.login-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 45%; /* co giãn theo container */
+  min-width: 300px;
+}
+
+.login-box h2 {
+  font-family: "Pacifico", cursive;
+  font-size: 28px;
+  color: rgb(0, 0, 0);
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 10px;
+  background: #2d6a4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-image img {
+  max-width: 100%; /* ảnh không bị tràn */
+  height: auto;
+  border-radius: 20px;
+}

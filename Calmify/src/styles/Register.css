@@ -1,0 +1,31 @@
+.form-row {
+  display: flex;
+  gap: 15px; /* khoảng cách giữa 2 cột */
+  margin-bottom: 15px;
+}
+
+.form-row select {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Placeholder option nhạt */
+select option[value=""] {
+  color: #aaa;
+}
+
+select {
+  color: #444; /* chữ bình thường */
+}
+
+select:invalid {
+  color: #aaa; /* chữ nhạt khi chưa chọn */
+}
+.form-row.single select {
+  width: 100%;
+}
